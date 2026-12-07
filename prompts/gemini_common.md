@@ -22,7 +22,7 @@ a pink ribbon hair clip on one side of her head.
 Vertical 9:16 food ASMR short video, photorealistic, bright soft key light, shallow depth of field,
 warm appetizing color, pink-and-white cozy room background slightly blurred.
 The food is the main subject and fills most of the frame; she is behind the food.
-A HUGE amount of food: an oversized platter piled high like a mountain with many pieces (dozens), more food than one person could normally eat.
+A HUGE amount of food, shown by size comparison: a giant platter about 70 cm wide (much wider than her shoulders), the pile stacked as tall as her face, plus several more full platters covering the whole table.
 Every bite-sized piece is eaten WHOLE in one single bite: she puts the entire piece into her mouth at once, never bites it in half.
 Audio: realistic, crisp eating ASMR sounds (crunch, sizzle, slurp as appropriate), no background music.
 Natural hand and finger movement, natural chewing with closed mouth, food never disappears suddenly.
@@ -34,6 +34,10 @@ Avoid: small portions, only a few pieces, biting a piece in half, half-eaten pie
 open-mouth messy chewing, sauce smeared on lips, food falling out of the mouth, text overlays, logos, brand names,
 real restaurant names, subtitles, background music, any other people, celebrities.
 ```
+
+## 量を出すコツ（2026-12-07 チキン南蛮で確認）
+- 「huge」「mountain」だけでは普通の大皿止まりだった。**大きさを体と比べて具体的に書く**（皿の直径・肩より広い・顔の高さまで積む・テーブル一面に皿）。
+- 料理の描写はSceneの先頭に置き、構図は「少し上から、皿全体と彼女の上半身が入る」と指定する。
 
 ## SCENEの書き方（クリップごと）
 - A：0〜8秒。巨大な料理のアップから始まり、あやみが持ち上げて一口目。

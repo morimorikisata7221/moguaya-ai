@@ -10,6 +10,7 @@
 
 ## 生成の記録
 - A 1回目（2026-12-07）：顔・髪・衣装はプロフィール画像とよく一致。ただし①皿の量が少なく大食い感がない ②1個を半分かじって残した → 最低条件違反で作り直し（記録：`quality/reviews/20261207_chicken_nanban_A1.md`）
+- A 2回目（2026-12-07）：丸ごと一口◎、唇のソースも解消。顔・衣装も一致。ただし量はまだ普通の大皿程度 → 皿の大きさ・積む高さを体と比べて具体的に指定（記録：`quality/reviews/20261207_chicken_nanban_A2.md`）。次が規定上最後の作り直し
 
 - フォーマット：`prompts/format_asmr_loop.md`（約20秒・9:16・ループ）
 - 参照画像はアップロードしない（Geminiが断るため）。下のプロンプトだけで生成
@@ -32,12 +33,12 @@ a pink ribbon hair clip on one side of her head.
 Vertical 9:16 food ASMR short video, photorealistic, bright soft key light, shallow depth of field,
 warm appetizing color, pink-and-white cozy room background slightly blurred.
 The food is the main subject and fills most of the frame; she is behind the food.
-A HUGE amount of food: an oversized platter piled high like a mountain with many pieces (dozens), more food than one person could normally eat.
+A HUGE amount of food, shown by size comparison: a giant platter about 70 cm wide (much wider than her shoulders), the pile stacked as tall as her face, plus several more full platters covering the whole table.
 Every bite-sized piece is eaten WHOLE in one single bite: she puts the entire piece into her mouth at once, never bites it in half.
 Audio: realistic, crisp eating ASMR sounds (crunch, sizzle, slurp as appropriate), no background music.
 Natural hand and finger movement, natural chewing with closed mouth, food never disappears suddenly.
 
-Scene: Opens on an extreme close-up of an oversized platter piled high like a mountain with dozens of pieces: bite-sized chicken nanban pieces (crispy fried chicken glazed in sweet vinegar sauce) covered with thick chunky tartar sauce and parsley, filling about 70% of the vertical frame, steam rising. She sits behind the mountain of food, eyes sparkling with surprise. She picks up one whole piece with chopsticks, lifts it toward the camera, then puts the ENTIRE piece into her mouth in one single bite and chews with her mouth closed and a happy face; the platter is still piled high. Sound: crunchy batter, creamy sauce.
+Scene: A giant platter about 70 cm wide, much wider than her shoulders, holding about 60 bite-sized chicken nanban pieces (crispy fried chicken glazed in sweet vinegar sauce) covered with thick chunky tartar sauce and parsley, stacked in a tall mountain as high as her face; several more full platters of the same food cover the whole table. Camera slightly above, the giant platter fills the lower 70% of the vertical frame, steam rising. She sits behind the mountain of food, eyes sparkling with surprise. She picks up one whole piece with chopsticks, lifts it toward the camera, then puts the ENTIRE piece into her mouth in one single bite and chews with her mouth closed and a happy face; the platter is still piled high. Sound: crunchy batter, creamy sauce.
 
 Avoid: small portions, only a few pieces, biting a piece in half, half-eaten pieces, changing her face or hairstyle, extra fingers, deformed hands, food vanishing or teleporting,
 open-mouth messy chewing, sauce smeared on lips, food falling out of the mouth, text overlays, logos, brand names,
@@ -54,12 +55,12 @@ a pink ribbon hair clip on one side of her head.
 Vertical 9:16 food ASMR short video, photorealistic, bright soft key light, shallow depth of field,
 warm appetizing color, pink-and-white cozy room background slightly blurred.
 The food is the main subject and fills most of the frame; she is behind the food.
-A HUGE amount of food: an oversized platter piled high like a mountain with many pieces (dozens), more food than one person could normally eat.
+A HUGE amount of food, shown by size comparison: a giant platter about 70 cm wide (much wider than her shoulders), the pile stacked as tall as her face, plus several more full platters covering the whole table.
 Every bite-sized piece is eaten WHOLE in one single bite: she puts the entire piece into her mouth at once, never bites it in half.
 Audio: realistic, crisp eating ASMR sounds (crunch, sizzle, slurp as appropriate), no background music.
 Natural hand and finger movement, natural chewing with closed mouth, food never disappears suddenly.
 
-Scene: Close-up continuing the same meal: the huge platter of bite-sized chicken nanban pieces (crispy fried chicken glazed in sweet vinegar sauce) covered with thick chunky tartar sauce and parsley still piled high in the foreground. Slow push-in on the texture of the food, then she picks up another whole piece and eats it in one single bite, chewing with her mouth closed, cheeks full, eyes closed in bliss. She says one short happy line in Japanese with a soft Miyazaki accent: "てげうめぇ〜♡" (te-ge u-mee). Sound: crisp crunchy batter, creamy sauce, very clear eating ASMR.
+Scene: Continuing the same meal: the giant 70 cm platter of bite-sized chicken nanban pieces (crispy fried chicken glazed in sweet vinegar sauce) covered with thick chunky tartar sauce and parsley, still stacked as high as her face, in the foreground. Slow push-in on the texture of the food, then she picks up another whole piece and eats it in one single bite, chewing with her mouth closed, cheeks full, eyes closed in bliss. She says one short happy line in Japanese with a soft Miyazaki accent: "てげうめぇ〜♡" (te-ge u-mee). Sound: crisp crunchy batter, creamy sauce, very clear eating ASMR.
 
 Avoid: small portions, only a few pieces, biting a piece in half, half-eaten pieces, changing her face or hairstyle, extra fingers, deformed hands, food vanishing or teleporting,
 open-mouth messy chewing, sauce smeared on lips, food falling out of the mouth, text overlays, logos, brand names,
@@ -76,12 +77,12 @@ a pink ribbon hair clip on one side of her head.
 Vertical 9:16 food ASMR short video, photorealistic, bright soft key light, shallow depth of field,
 warm appetizing color, pink-and-white cozy room background slightly blurred.
 The food is the main subject and fills most of the frame; she is behind the food.
-A HUGE amount of food: an oversized platter piled high like a mountain with many pieces (dozens), more food than one person could normally eat.
+A HUGE amount of food, shown by size comparison: a giant platter about 70 cm wide (much wider than her shoulders), the pile stacked as tall as her face, plus several more full platters covering the whole table.
 Every bite-sized piece is eaten WHOLE in one single bite: she puts the entire piece into her mouth at once, never bites it in half.
 Audio: realistic, crisp eating ASMR sounds (crunch, sizzle, slurp as appropriate), no background music.
 Natural hand and finger movement, natural chewing with closed mouth, food never disappears suddenly.
 
-Scene: Same table with the bite-sized chicken nanban pieces (crispy fried chicken glazed in sweet vinegar sauce) covered with thick chunky tartar sauce and parsley still piled high (it never looks finished). She swallows, smiles, and reaches for the next whole piece. End on the same framing as the opening: food filling the lower 70% of the frame, she is behind it lifting the next whole piece toward the camera. Sound: crunchy batter, creamy sauce.
+Scene: Same table: the giant 70 cm platter of bite-sized chicken nanban pieces (crispy fried chicken glazed in sweet vinegar sauce) covered with thick chunky tartar sauce and parsley still stacked as high as her face, more full platters around (it never looks finished). She swallows, smiles, and reaches for the next whole piece. End on the same framing as the opening: food filling the lower 70% of the frame, she is behind it lifting the next whole piece toward the camera. Sound: crunchy batter, creamy sauce.
 
 Avoid: small portions, only a few pieces, biting a piece in half, half-eaten pieces, changing her face or hairstyle, extra fingers, deformed hands, food vanishing or teleporting,
 open-mouth messy chewing, sauce smeared on lips, food falling out of the mouth, text overlays, logos, brand names,
