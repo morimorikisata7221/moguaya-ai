@@ -33,24 +33,27 @@ def main():
     food = dish["food_en"]
     scenes = {
         "A（0〜8秒：冒頭インパクト→一口目）":
-            f"Scene: Opens on an extreme close-up of a {food}, filling about 70% of the vertical frame, "
-            f"steam rising. Ayami sits behind the food, eyes sparkling with surprise. "
-            f"She lifts one big piece toward the camera, then takes a big first bite and chews with a happy face. "
+            f"Scene: Opens on an extreme close-up of an oversized platter piled high like a mountain with dozens of pieces: {food}, "
+            f"filling about 70% of the vertical frame, steam rising. She sits behind the mountain of food, eyes sparkling with surprise. "
+            f"She picks up one whole piece with chopsticks, lifts it toward the camera, then puts the ENTIRE piece into her mouth "
+            f"in one single bite and chews with her mouth closed and a happy face; the platter is still piled high. "
             f"Sound: {dish['asmr']}.",
         "B（8秒：質感と咀嚼ASMR）":
-            f"Scene: Close-up continuing the same meal of {food}. Slow push-in on the texture of the food, "
-            f"then Ayami chewing with her mouth closed, cheeks full, eyes closed in bliss. "
+            f"Scene: Close-up continuing the same meal: the huge platter of {food} still piled high in the foreground. "
+            f"Slow push-in on the texture of the food, then she picks up another whole piece and eats it in one single bite, "
+            f"chewing with her mouth closed, cheeks full, eyes closed in bliss. "
             f"She says one short happy line in Japanese. Sound: crisp {dish['asmr']}, very clear eating ASMR.",
         "C（8秒・使うのは4秒前後：次の一口→冒頭と同じ構図）":
             f"Scene: Same table with the {food} still piled high (it never looks finished). "
-            f"Ayami swallows, smiles, and reaches for the next big piece. "
+            f"She swallows, smiles, and reaches for the next whole piece. "
             f"End on the same framing as the opening: food filling the lower 70% of the frame, "
-            f"Ayami behind it lifting the next piece toward the camera. Sound: {dish['asmr']}.",
+            f"she is behind it lifting the next whole piece toward the camera. Sound: {dish['asmr']}.",
     }
     vid = f"{day}_{dish_id}"
     lines = [f"# 制作指示：{vid}（{dish['name']}）", "",
              "- フォーマット：`prompts/format_asmr_loop.md`（約20秒・9:16・ループ）",
-             "- 参照画像：`character/reference/icon_miyazakigyu.png` をGeminiにアップロード",
+             "- 参照画像はアップロードしない（Geminiが断るため）。下のプロンプトだけで生成",
+             "- 最低条件：料理は大皿に山盛り／一口サイズは一口で丸ごと食べる（満たさなければ作り直し）",
              f"- 保存先：Drive `MOGUAYA_AI/生成素材/{vid}/` に A.mp4 / B.mp4 / C.mp4",
              "- セリフ（B）：`character/voice_dialect.md` の確認済みから1つ。未確認なら「いただきもぐもぐ♡」",
              "- 再生成は各クリップ最大2回", "",

@@ -6,33 +6,33 @@ Geminiアプリ（月額プラン）で手動生成する。各クリップの�
 
 ## 生成設定（アプリで選べる範囲で）
 - 縦長 9:16（選べない場合は横長で生成し、編集で中央を切り出す。その場合は料理を画面中央に置く）
-- 参照画像：`character/reference/icon_miyazakigyu.png`（顔・衣装の参照）をアップロードして生成
+- 参照画像は**アップロードしない**。写真風の顔をアップロードすると「実在の公人は描けない」と断られる（2026-12-07確認）。顔・衣装は下のCHARACTERの文章で指定する。
 - 1本ずつ生成し、気に入ったものだけDriveに保存（同じクリップの再生成は最大2回）
 
 ## CHARACTER（毎回そのまま入れる）
 ```
-A 25-year-old Japanese idol girl named Ayami (the same person as in the reference image).
-Black to dark-brown chin-length bob with see-through straight bangs, large brown eyes,
-dimples when smiling, fair skin, neat and friendly face, slim model figure.
-Outfit: white puff-sleeve top with a white round collar trimmed in pink, a large pink ribbon bow
-at the chest, pink accent lines; a pink ribbon hair clip on one side of her head.
-Keep her face, hairstyle and outfit exactly consistent with the reference image.
+An original fictional Japanese woman in her mid-20s: black chin-length bob with see-through straight bangs,
+large brown eyes, dimples when smiling, fair skin, friendly gentle face, slim figure.
+Outfit: white puff-sleeve top with a white round collar trimmed in pink, a large pink ribbon bow at the chest,
+a pink ribbon hair clip on one side of her head.
 ```
 
 ## STYLE（毎回そのまま入れる）
 ```
 Vertical 9:16 food ASMR short video, photorealistic, bright soft key light, shallow depth of field,
 warm appetizing color, pink-and-white cozy room background slightly blurred.
-The food is the main subject and fills most of the frame; the girl is behind the food.
+The food is the main subject and fills most of the frame; she is behind the food.
+A HUGE amount of food: an oversized platter piled high like a mountain with many pieces (dozens), more food than one person could normally eat.
+Every bite-sized piece is eaten WHOLE in one single bite: she puts the entire piece into her mouth at once, never bites it in half.
 Audio: realistic, crisp eating ASMR sounds (crunch, sizzle, slurp as appropriate), no background music.
 Natural hand and finger movement, natural chewing with closed mouth, food never disappears suddenly.
 ```
 
 ## AVOID（毎回そのまま入れる）
 ```
-Avoid: changing her face or hairstyle, extra fingers, deformed hands, food vanishing or teleporting,
-open-mouth messy chewing, food falling out of the mouth, text overlays, logos, brand names,
-real restaurant names, subtitles, background music, any other people.
+Avoid: small portions, only a few pieces, biting a piece in half, half-eaten pieces, changing her face or hairstyle, extra fingers, deformed hands, food vanishing or teleporting,
+open-mouth messy chewing, sauce smeared on lips, food falling out of the mouth, text overlays, logos, brand names,
+real restaurant names, subtitles, background music, any other people, celebrities.
 ```
 
 ## SCENEの書き方（クリップごと）
