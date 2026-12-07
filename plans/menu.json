@@ -1,5 +1,5 @@
 {
- "note": "status: decided=過去に決定 / candidate=候補 / made=制作済み / posted=投稿済み。food_en は Gemini用の料理描写。",
+ "note": "status: decided=過去に決定 / candidate=候補 / planned=制作指示あり / made=制作済み / posted=投稿済み。food_en は Gemini用の料理描写。",
  "items": [
   {
    "id": "miyazaki_gyoza",
@@ -29,9 +29,10 @@
    "id": "chicken_nanban",
    "name": "巨大チキン南蛮",
    "food_en": "gigantic chicken nanban with thick tartar sauce",
-   "status": "candidate",
+   "status": "planned",
    "asmr": "crunchy batter, creamy sauce",
-   "region": "宮崎"
+   "region": "宮崎",
+   "video_id": "20261207_chicken_nanban"
   },
   {
    "id": "karamen",

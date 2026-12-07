@@ -41,7 +41,7 @@ AI生成キャラクター「もぐあや（あやみ）」のInstagramリール
 
 ## 作業手順（1本あたり）
 1. 企画：`plans/menu.json` から1品選び、`plans/shots/<動画ID>.md` に制作指示を書く（`python3 scripts/new_shot.py <料理ID>` で雛形）。
-2. 生成：ユーザーが制作指示のプロンプトでGeminiアプリから3クリップ生成し、Driveの `MOGUAYA_AI/生成素材/<動画ID>/` に置く。
+2. 生成：ユーザーが制作指示のプロンプトでGeminiアプリから3クリップ生成し、Driveの `MOGUAYA_AI/生成素材/<動画ID>/` に置く（フォルダの場所は `PROGRESS.md`）。
 3. 編集：`python3 scripts/edit_reel.py --id <動画ID> clip1.mp4 clip2.mp4 clip3.mp4`（9:16化・つなぎ・ループ・音量・AI表記）。
 4. 評価：`python3 scripts/check_reel.py output/<動画ID>.mp4` で自動計測＋フレーム書き出し→目視で採点し `quality/reviews/<動画ID>.md` に記録。
 5. 投稿文：`posts/<動画ID>.md` に作成。ユーザーが投稿。
