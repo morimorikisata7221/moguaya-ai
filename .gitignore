@@ -1,0 +1,10 @@
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+output/
+work/
+input/
+__pycache__/
+.env
