@@ -48,12 +48,15 @@ def main():
             f"three whole pieces within eight seconds. The platter always stays piled high. "
             f"In the last second, with her mouth empty, she smiles and says {{LINE}}, spoken only, with no on-screen text. "
             f"Sound: crisp {dish['asmr']}, very clear eating ASMR.",
-        "C（8秒・使うのは4秒前後：次の一口→冒頭と同じ構図）":
-            f"Scene: Same table: the giant 70 cm platter of {food} still stacked as high as her face, more full platters around (it never looks finished). "
-            f"Continuing directly from the previous shot (no new establishing shot), she keeps eating one whole piece after another in single bites, "
-            f"then reaches for the next whole piece. "
-            f"End on the same framing as the opening: food filling the lower 70% of the frame, "
-            f"she is behind it lifting the next whole piece toward the camera. Sound: {dish['asmr']}.",
+        "C（8秒・使うのは4〜5秒：次から次へ→冒頭と同じ構図で終わる。セリフなし）":
+            f"Scene: This continues directly from the previous shot with no new establishing shot: medium close-up, "
+            f"the giant 70 cm platter of {food}, still stacked high, in the lower part of the frame (it never looks finished). "
+            f"She keeps eating continuously: she eats one whole piece in a single bite, chews happily with her mouth closed, "
+            f"then right away eats another whole piece in a single bite. "
+            f"Then the camera gently pulls back to the opening framing: camera slightly above, the giant platter fills the lower half "
+            f"of the frame with more full platters of the same food in the foreground, and she looks at the mountain of food "
+            f"with sparkling, surprised eyes, holding her chopsticks ready for the next piece. "
+            f"She does not speak. Sound: {dish['asmr']}, very clear eating ASMR.",
     }
     line = dish.get("line_romaji", "Itadaki mogu mogu")
     scenes = {k: v.replace("{LINE}", f'in Japanese with a soft Miyazaki accent: "{line}"') for k, v in scenes.items()}
