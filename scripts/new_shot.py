@@ -43,8 +43,8 @@ def main():
         "B（8秒：質感と咀嚼ASMR）":
             f"Scene: Continuing the same meal: the giant 70 cm platter of {food}, still stacked as high as her face, in the foreground. "
             f"Slow push-in on the texture of the food, then she picks up another whole piece and eats it in one single bite, "
-            f"chewing with her mouth closed, cheeks full, eyes closed in bliss. "
-            f"She says one short happy line in Japanese. Sound: crisp {dish['asmr']}, very clear eating ASMR.",
+            f"chewing with her mouth closed, cheeks full, eyes closed in bliss; after swallowing, she opens her eyes and "
+            f"says one short happy line in Japanese. Sound: crisp {dish['asmr']}, very clear eating ASMR.",
         "C（8秒・使うのは4秒前後：次の一口→冒頭と同じ構図）":
             f"Scene: Same table: the giant 70 cm platter of {food} still stacked as high as her face, more full platters around (it never looks finished). "
             f"She swallows, smiles, and reaches for the next whole piece. "
