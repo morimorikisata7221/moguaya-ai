@@ -7,7 +7,7 @@
   3. クリップ同士を短いクロスフェードでつなぐ
   4. 末尾を冒頭へクロスフェードさせ、繰り返し再生で継ぎ目が見えないループにする
   5. 音量を -14 LUFS 前後（トゥルーピーク -1.5 dBTP）にそろえる（2パス loudnorm）
-  6. 右上に小さくAI表記を焼き込む
+  6. 左上に小さくAI表記を焼き込む（右上は髪リボンに重なるため）
 
 使い方:
   python3 scripts/edit_reel.py --id 20261210_chicken_nanban A.mp4 B.mp4 C.mp4
@@ -120,7 +120,7 @@ def finish(src, dst, label, font, lufs):
     if label:
         text = label.replace("\\", "\\\\").replace(":", "\\:").replace("'", "’")
         vf = (f"drawtext=fontfile='{font}':text='{text}':fontsize=34:fontcolor=white@0.92:"
-              f"box=1:boxcolor=black@0.35:boxborderw=12:x=w-tw-48:y=150")
+              f"box=1:boxcolor=black@0.35:boxborderw=12:x=48:y=150")
     run(["ffmpeg", "-y", "-v", "error", "-i", src, "-vf", vf, "-af", af,
          "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-profile:v", "high", "-pix_fmt", "yuv420p",
          "-r", str(FPS), "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", dst])
@@ -147,7 +147,7 @@ def main():
     ap.add_argument("--target", type=float, default=20.0, help="目標の尺（秒）。--trim が無い場合、最後のクリップを切り詰めて合わせる")
     ap.add_argument("--xfade", type=float, default=0.3, help="クリップ間のクロスフェード秒")
     ap.add_argument("--loop-fade", type=float, default=0.5, help="末尾→冒頭のループ用クロスフェード秒（0で無効）")
-    ap.add_argument("--label", default="AI生成キャラクター", help="右上のAI表記（空文字で無し）")
+    ap.add_argument("--label", default="AI生成キャラクター", help="左上のAI表記（空文字で無し）")
     ap.add_argument("--lufs", type=float, default=-14.0)
     ap.add_argument("--font", default=next((f for f in FONTS if os.path.exists(f)), ""))
     ap.add_argument("--outdir", default="output")
