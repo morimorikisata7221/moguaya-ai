@@ -32,12 +32,17 @@ Natural hand and finger movement, natural chewing with closed mouth, food never 
 ```
 Avoid: small portions, only a few pieces, biting a piece in half, half-eaten pieces, changing her face or hairstyle, extra fingers, deformed hands, food vanishing or teleporting,
 open-mouth messy chewing, sauce smeared on lips, food falling out of the mouth, text overlays, logos, brand names,
-real restaurant names, subtitles, background music, any other people, celebrities.
+real restaurant names, subtitles, on-screen captions of the dialogue, Japanese characters on screen, background music, any other people, celebrities.
 ```
 
 ## 量を出すコツ（2026-12-07 チキン南蛮で確認）
 - 「huge」「mountain」だけでは普通の大皿止まりだった。**大きさを体と比べて具体的に書く**（皿の直径・肩より広い・顔の高さまで積む・テーブル一面に皿）。
 - 料理の描写はSceneの先頭に置き、構図は「少し上から、皿全体と彼女の上半身が入る」と指定する。
+
+## テンポ・つながり（2026-12-10 チキン南蛮Bで確認）
+- B・Cは「前のクリップの続き」と明記し、引きの全景から始めない（毎回最初から始まるとつながりが切れる）。
+- 次から次へどんどん食べる：8秒で丸ごと一口×3個が目安。
+- セリフは日本語の文字で書くと画面に字幕が焼き込まれた → **ローマ字で書き、"spoken only, no on-screen text" を付ける**。
 
 ## SCENEの書き方（クリップごと）
 - A：0〜8秒。巨大な料理のアップから始まり、あやみが持ち上げて一口目。

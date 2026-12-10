@@ -40,17 +40,23 @@ def main():
             f"She picks up one whole piece with chopsticks, lifts it toward the camera, then puts the ENTIRE piece into her mouth "
             f"in one single bite and chews with her mouth closed and a happy face; the platter is still piled high. "
             f"Sound: {dish['asmr']}.",
-        "B（8秒：質感と咀嚼ASMR）":
-            f"Scene: Continuing the same meal: the giant 70 cm platter of {food}, still stacked as high as her face, in the foreground. "
-            f"Slow push-in on the texture of the food, then she picks up another whole piece and eats it in one single bite, "
-            f"chewing with her mouth closed, cheeks full, eyes closed in bliss; after swallowing, she opens her eyes and "
-            f"says one short happy line in Japanese. Sound: crisp {dish['asmr']}, very clear eating ASMR.",
+        "B（8秒：次から次へ連続で食べる＋最後に一言）":
+            f"Scene: This continues directly from the previous shot with no new establishing shot: medium close-up from slightly above, "
+            f"her face in the upper third, the giant 70 cm platter of {food}, still stacked high, filling the lower 60% of the frame. "
+            f"She eats continuously, one piece right after another with no pause: she picks up a whole piece and eats it in one single bite, "
+            f"chews happily with her mouth closed, then right away picks up the next whole piece and eats it in one single bite, then a third one: "
+            f"three whole pieces within eight seconds. The platter always stays piled high. "
+            f"In the last second, with her mouth empty, she smiles and says {{LINE}}, spoken only, with no on-screen text. "
+            f"Sound: crisp {dish['asmr']}, very clear eating ASMR.",
         "C（8秒・使うのは4秒前後：次の一口→冒頭と同じ構図）":
             f"Scene: Same table: the giant 70 cm platter of {food} still stacked as high as her face, more full platters around (it never looks finished). "
-            f"She swallows, smiles, and reaches for the next whole piece. "
+            f"Continuing directly from the previous shot (no new establishing shot), she keeps eating one whole piece after another in single bites, "
+            f"then reaches for the next whole piece. "
             f"End on the same framing as the opening: food filling the lower 70% of the frame, "
             f"she is behind it lifting the next whole piece toward the camera. Sound: {dish['asmr']}.",
     }
+    line = dish.get("line_romaji", "Itadaki mogu mogu")
+    scenes = {k: v.replace("{LINE}", f'in Japanese with a soft Miyazaki accent: "{line}"') for k, v in scenes.items()}
     vid = f"{day}_{dish_id}"
     lines = [f"# 制作指示：{vid}（{dish['name']}）", "",
              "- フォーマット：`prompts/format_asmr_loop.md`（約20秒・9:16・ループ）",
