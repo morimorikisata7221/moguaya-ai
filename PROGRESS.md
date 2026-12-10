@@ -7,7 +7,7 @@
 - 宮崎弁：確認済みセリフは `character/voice_dialect.md`（2026-12-07）。
 
 ## 次にやること
-1. ユーザー：`plans/shots/20261207_chicken_nanban.md`（復活のチキン南蛮）のプロンプトA・B・CでGemini生成（A1回目は最低条件違反で作り直し中） → Drive `MOGUAYA_AI/生成素材/20261207_chicken_nanban/` に保存。
+1. ユーザー：`plans/shots/20261207_chicken_nanban.md`（復活のチキン南蛮）のプロンプトA・B・CでGemini生成（A：3回目を採用・Drive保存済み。次はB） → Drive `MOGUAYA_AI/生成素材/20261207_chicken_nanban/` に保存。
 2. Claude：Driveから取得して編集（`scripts/edit_reel.py`）→ 評価（`scripts/check_reel.py` ＋ `quality/rubric.md`）→ 完成動画を Drive `MOGUAYA_AI/完成動画/` へ。
 3. ユーザー：試聴でASMR・セリフを確認。合格なら `posts/20261207_chicken_nanban.md` で投稿。
 4. ユーザー：Instagramをプロアカウント化し、`IG_ACCESS_TOKEN` をGitHubのSecretに登録。
