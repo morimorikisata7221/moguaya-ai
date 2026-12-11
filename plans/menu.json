@@ -1,0 +1,111 @@
+{
+ "note": "status: decided=過去に決定 / candidate=候補 / planned=制作指示あり / made=制作済み / posted=投稿済み。food_en は Gemini用の料理描写。",
+ "items": [
+  {
+   "id": "miyazaki_gyoza",
+   "name": "宮崎餃子",
+   "food_en": "giant platter of crispy pan-fried Miyazaki-style gyoza arranged in a big circle with bean sprouts in the center",
+   "status": "decided",
+   "asmr": "crispy crunch, sizzle",
+   "region": "宮崎"
+  },
+  {
+   "id": "iseebi_ebifry",
+   "name": "伊勢海老のエビフライ（日南）",
+   "food_en": "huge spiny-lobster fried shrimp with golden panko, tartar sauce on the side",
+   "status": "decided",
+   "asmr": "loud crunchy bite",
+   "region": "宮崎"
+  },
+  {
+   "id": "nikumaki_onigiri",
+   "name": "肉巻きおにぎり",
+   "food_en": "tower of glossy sweet-soy glazed meat-wrapped rice balls",
+   "status": "decided",
+   "asmr": "sticky glaze, soft chew",
+   "region": "宮崎"
+  },
+  {
+   "id": "chicken_nanban",
+   "name": "巨大チキン南蛮",
+   "food_en": "bite-sized chicken nanban pieces (crispy fried chicken glazed in sweet vinegar sauce) covered with thick chunky tartar sauce and parsley",
+   "status": "planned",
+   "asmr": "crunchy batter, creamy sauce",
+   "region": "宮崎",
+   "video_id": "20261207_chicken_nanban",
+   "line_romaji": "Te-ge u-mee"
+  },
+  {
+   "id": "karamen",
+   "name": "山盛り辛麺",
+   "food_en": "mountain of spicy red Miyazaki karamen noodles with minced meat, egg and garlic chives",
+   "status": "candidate",
+   "asmr": "slurp",
+   "region": "宮崎"
+  },
+  {
+   "id": "jidori_sumibiyaki",
+   "name": "炭火焼き地鶏",
+   "food_en": "heap of charcoal-grilled jidori chicken, smoky and blackened, on an iron plate",
+   "status": "candidate",
+   "asmr": "sizzle, firm chew",
+   "region": "宮崎"
+  },
+  {
+   "id": "miyazakigyu_steak",
+   "name": "宮崎牛ステーキ",
+   "food_en": "thick marbled Miyazaki wagyu steak slices on a sizzling plate",
+   "status": "candidate",
+   "asmr": "sizzle, juicy",
+   "region": "宮崎"
+  },
+  {
+   "id": "lettuce_maki",
+   "name": "巨大レタス巻き",
+   "food_en": "giant lettuce-and-shrimp mayo sushi roll slices",
+   "status": "candidate",
+   "asmr": "crisp lettuce crunch",
+   "region": "宮崎"
+  },
+  {
+   "id": "kamaage_udon",
+   "name": "釜揚げうどん",
+   "food_en": "huge wooden tub of steaming kamaage udon with dipping sauce",
+   "status": "candidate",
+   "asmr": "slurp",
+   "region": "宮崎"
+  },
+  {
+   "id": "mango_parfait",
+   "name": "マンゴーパフェ",
+   "food_en": "towering mango parfait with fresh Miyazaki mango slices",
+   "status": "candidate",
+   "asmr": "creamy, soft",
+   "region": "宮崎"
+  },
+  {
+   "id": "cheese_manju",
+   "name": "チーズ饅頭",
+   "food_en": "pyramid of Miyazaki cheese manju buns, one broken to show melted cheese",
+   "status": "candidate",
+   "asmr": "flaky crumble",
+   "region": "宮崎"
+  },
+  {
+   "id": "hyuganatsu_sweets",
+   "name": "日向夏スイーツ",
+   "food_en": "hyuganatsu citrus tart and jelly assortment, bright yellow",
+   "status": "candidate",
+   "asmr": "juicy citrus",
+   "region": "宮崎"
+  },
+  {
+   "id": "hiyajiru",
+   "name": "冷や汁",
+   "food_en": "big bowl of cold hiyajiru miso soup over rice with cucumber and sesame",
+   "status": "candidate",
+   "asmr": "slurp, cool",
+   "region": "宮崎"
+  }
+ ]
+}

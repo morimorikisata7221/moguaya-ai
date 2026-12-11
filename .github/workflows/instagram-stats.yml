@@ -1,0 +1,52 @@
+# Instagramの数値を毎日取得して analytics/data/ に保存する。毎週月曜にトークンの期限も延長する。
+# Secret IG_ACCESS_TOKEN が未登録の間は何もしない。
+name: instagram-stats
+
+on:
+  schedule:
+    - cron: "17 22 * * *"   # 毎日 07:17 JST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram-stats
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: トークン確認
+        id: tok
+        run: |
+          if [ -z "$IG_ACCESS_TOKEN" ]; then echo "IG_ACCESS_TOKEN 未登録のためスキップ"; echo "ok=0" >> "$GITHUB_OUTPUT"; else echo "ok=1" >> "$GITHUB_OUTPUT"; fi
+
+      - name: トークンの期限を延長（月曜または手動実行時）
+        if: steps.tok.outputs.ok == '1'
+        run: |
+          if [ "$(TZ=Asia/Tokyo date +%u)" = "1" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python3 automation/fetch_instagram.py --refresh
+          fi
+
+      - name: 数値を取得
+        if: steps.tok.outputs.ok == '1'
+        run: python3 automation/fetch_instagram.py
+
+      - name: 保存
+        if: steps.tok.outputs.ok == '1'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add analytics/data
+          git diff --cached --quiet || git commit -m "Instagram数値 $(TZ=Asia/Tokyo date +%Y-%m-%d)"
+          git push
